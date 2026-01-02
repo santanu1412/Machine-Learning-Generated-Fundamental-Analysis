@@ -1,0 +1,11 @@
+{
+  "companies": [
+    {
+      "ticker": "RELIANCE",
+      "company_name": "Reliance Industries",
+      "score": 85.5,
+      "pros": ["Strong Growth", "Excellent D/E Ratio"],
+      "cons": ["Commodity Risk"]
+    }
+  ]
+}
